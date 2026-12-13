@@ -1,0 +1,4 @@
+html,body{margin:0;padding:0;background:#06121e;color:#f4e9d4;font-family:Georgia,serif}
+#stage{display:grid;place-items:center;min-height:100vh;background:radial-gradient(circle at 50% 30%,#123a52,#06121e 70%)}
+#game{width:min(100vw,160vh);height:auto;display:block;box-shadow:0 24px 80px #000c;cursor:pointer}
+#status{position:absolute;left:-9999px}
